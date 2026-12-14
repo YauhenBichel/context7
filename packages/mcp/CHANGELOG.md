@@ -1,5 +1,12 @@
 # @upstash/context7-mcp
 
+## 4.9.10
+
+### Patch Changes
+
+- eced010: While a repository's source is being indexed, the code tools keep the server's note on how long indexing has run, and say when to call again and for how long, instead of asking for exactly one more call.
+- 9ff8295: Add the experimental `diff-code` MCP tool and the `ctx7 diff` command: compare a library's source code between two git tags (changed exported symbols, changed files or the unified diff).
+
 ## 4.9.9
 
 ### Patch Changes
